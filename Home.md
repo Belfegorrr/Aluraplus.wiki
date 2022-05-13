@@ -1,3 +1,2 @@
-
-![Alura](https://user-images.githubusercontent.com/99693092/168383153-fabc5aa2-c868-4b0a-b36f-7c33d0f166ae.png)
+![](https://uw2a-api.samsungcloud.com/mors/v2/public/download/M1G9G7smLCtP4zfckZqcLjJcMgPixYzU2pFQYjvAA6CYAuDM2_760?auth_code=5276)
 
